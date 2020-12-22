@@ -5,4 +5,9 @@ Enemies are scattered throughout Black Friday. They do not respawn and only come
 * Pizza
 * Rotini Cannon
 * Plug Snake
-# BT 5-10
+* Cart Man
+* Pizza Box
+# BT 6-10
+* Cheese Walker
+* Pizza
+* Gargantuan Pizza
