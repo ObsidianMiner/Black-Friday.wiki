@@ -3,7 +3,7 @@ This wiki is used for tips, information, or statistics for the Cheese Stick Stud
 
 
 ***
-## Enemies
+## [Enemies](https://github.com/ObsidianMiner/Black-Friday/wiki/Enemies)
 ## Levels
 ## Items
 ***
